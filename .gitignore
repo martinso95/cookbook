@@ -19,6 +19,3 @@ backups/
 *.dump
 
 .DS_Store
-
-# temporary handover notes, not part of the project
-handover/

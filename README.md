@@ -6,7 +6,7 @@ A hobby project, built from scratch in small steps to learn modern web tools.
 
 ## Status
 
-The project setup is in place: one simple page, design colors, tests and automatic checks. No recipes yet.
+The project setup is in place. No recipes yet.
 
 ## Run it locally
 
@@ -44,12 +44,14 @@ Every pull request runs all of these on GitHub.
 
 ## Stack
 
-In use: Next.js, TypeScript, Tailwind CSS and shadcn/ui. Planned: Neon (Postgres and photo storage), Drizzle and Better Auth, hosted on Vercel.
+| Need | Choice | Why |
+|---|---|---|
+| App | Next.js, React, TypeScript | One codebase for pages and server code |
+| Styling | Tailwind CSS, shadcn/ui on Base UI | Accessible components whose code we own |
+| Lint and format | Biome | One tool; the ESLint setup for Next.js does not support TypeScript 7 yet |
+| Tests | Vitest, Playwright | Fast logic tests, and real browsers including Safari's engine |
+| Packages | pnpm | Strict about undeclared packages |
 
-## Documentation
+Planned: Neon (database and photos), Drizzle, Better Auth, and hosting on Vercel.
 
-- [Plan](docs/plan.md): goal, stack, deliveries and technical rules
-- [Data model](docs/data-model.md): tables and predefined lists
-- [Design](docs/design.md): colors and behavior
-- [Decisions](docs/decisions.md): what was chosen and why
-- [AGENTS.md](AGENTS.md): working rules for AI coding agents
+What is not built yet is described in [docs/](docs/plan.md).
