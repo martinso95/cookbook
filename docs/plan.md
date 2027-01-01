@@ -8,7 +8,6 @@ Add, view, edit, delete, search and browse your own recipes, and follow them whi
 ## Deliveries
 Each is done only with loading, empty and error states.
 
-2. **Vercel:** hosting (Hobby plan, fra1 region), a preview for each PR, iPhone home screen icon (180 px PNG). Done: the page is live.
 3. **Database:** schema, migrations, predefined lists, backup script, test photo upload. Done: the owner can explain the tables.
 4. **Sign-in:** allow list, rate limit, password reset script, settings page (email, change password, sign out). The owner registers right after the deploy.
 5. **Add and view a recipe:** scaling, screen stays on while cooking.
@@ -30,7 +29,6 @@ Check limits and versions again when setting each one up.
 - **Better Auth, email and password:** users stay in our own database and we control who can sign up. No Google or GitHub sign-in.
 - **Zod** for validation, **Postgres full-text and pg_trgm** for typo-tolerant search.
 - **Up/down buttons, not drag and drop:** the drag libraries were unfinished or unreliable on phones.
-- **Vercel Hobby:** free, non-commercial only.
 - **Not verified:** that Vercel and Neon never remove projects that have been idle for a long time.
 
 ## Technical rules

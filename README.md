@@ -6,7 +6,7 @@ A hobby project, built from scratch in small steps to learn modern web tools.
 
 ## Status
 
-The project setup is in place. No recipes yet.
+Live at [cookbook-ms95.vercel.app](https://cookbook-ms95.vercel.app). No recipes yet.
 
 ## Run it locally
 
@@ -31,6 +31,13 @@ Before the first `pnpm test:e2e`, run `pnpm exec playwright install chromium web
 
 Every pull request runs all of these on GitHub.
 
+## Deployment
+
+Vercel builds and hosts the site. `vercel.json` makes server code run in Frankfurt.
+
+- **Pull request:** gets its own preview link, which needs a Vercel login.
+- **Merge to `main`:** updates the live site.
+
 ## Structure
 
 | Folder | Contents |
@@ -51,7 +58,8 @@ Every pull request runs all of these on GitHub.
 | Lint and format | Biome | One tool; the ESLint setup for Next.js does not support TypeScript 7 yet |
 | Tests | Vitest, Playwright | Fast logic tests, and real browsers including Safari's engine |
 | Packages | pnpm | Strict about undeclared packages |
+| Hosting | Vercel | Free for hobby projects, with a preview for every pull request |
 
-Planned: Neon (database and photos), Drizzle, Better Auth, and hosting on Vercel.
+Planned: Neon (database and photos), Drizzle and Better Auth.
 
 What is not built yet is described in [docs/](docs/plan.md).
