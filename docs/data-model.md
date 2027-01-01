@@ -1,5 +1,7 @@
 # Data model (every recipe belongs to a user)
 
+Not built yet. Remove this file once the database schema exists.
+
 | Table | Fields |
 |---|---|
 | recipe | id, owner, title (required), description, category, cuisine, yield_amount, yield_unit, total_minutes, source, notes, photo_key, photo_width, photo_height, created_at, updated_at |

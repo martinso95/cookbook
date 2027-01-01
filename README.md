@@ -6,16 +6,52 @@ A hobby project, built from scratch in small steps to learn modern web tools.
 
 ## Status
 
-Planning is done. The app has not been built yet; project setup is next.
+The project setup is in place. No recipes yet.
 
-## Planned stack
+## Run it locally
 
-Next.js, TypeScript, Tailwind CSS and shadcn/ui, with Neon (Postgres and photo storage), Drizzle and Better Auth, hosted on Vercel.
+You need [nvm](https://github.com/nvm-sh/nvm) and [pnpm](https://pnpm.io/installation).
 
-## Documentation
+```bash
+nvm install      # Node version from .nvmrc
+pnpm install
+pnpm dev         # http://localhost:3000
+```
 
-- [Plan](docs/plan.md): goal, stack, deliveries and technical rules
-- [Data model](docs/data-model.md): tables and predefined lists
-- [Design](docs/design.md): colors and behavior
-- [Decisions](docs/decisions.md): what was chosen and why
-- [AGENTS.md](AGENTS.md): working rules for AI coding agents
+| Command | What it does |
+|---|---|
+| `pnpm lint` | Checks code rules and formatting (Biome) |
+| `pnpm format` | Fixes formatting and simple problems |
+| `pnpm typecheck` | Checks types (TypeScript) |
+| `pnpm test` | Tests logic (Vitest) |
+| `pnpm build` | Builds the production version |
+| `pnpm test:e2e` | Tests pages in real browsers (Playwright); run `pnpm build` first |
+
+Before the first `pnpm test:e2e`, run `pnpm exec playwright install chromium webkit`.
+
+Every pull request runs all of these on GitHub.
+
+## Structure
+
+| Folder | Contents |
+|---|---|
+| `src/app/` | Pages, layout and global styles |
+| `src/assets/` | Images used by the code, such as the logo |
+| `src/components/ui/` | Basic building blocks, such as buttons (from shadcn/ui) |
+| `src/components/` | Cookbook's own shared components, made from those blocks |
+| `src/features/` | Code for one feature, with its tests next to it |
+| `e2e/` | Browser tests |
+
+## Stack
+
+| Need | Choice | Why |
+|---|---|---|
+| App | Next.js, React, TypeScript | One codebase for pages and server code |
+| Styling | Tailwind CSS, shadcn/ui on Base UI | Accessible components whose code we own |
+| Lint and format | Biome | One tool; the ESLint setup for Next.js does not support TypeScript 7 yet |
+| Tests | Vitest, Playwright | Fast logic tests, and real browsers including Safari's engine |
+| Packages | pnpm | Strict about undeclared packages |
+
+Planned: Neon (database and photos), Drizzle, Better Auth, and hosting on Vercel.
+
+What is not built yet is described in [docs/](docs/plan.md).

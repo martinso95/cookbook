@@ -1,12 +1,8 @@
 # Design
 
-Reference mockups: handover/screens/*.html (temporary) (open in a browser). They hold sample data and show layout, not production code. Where they differ from these docs, the docs win; ask the owner.
-
-## Tokens (dark only)
-background #171412, surface #231f1c, border #453e37 (cards, dividers), input border #82776c (form fields, at least 3:1 contrast), text #f5f1ea, muted #b8afa4, accent #f2b441 (dark text on accent), destructive #f08a80, image placeholder #3a3027, skeleton #2b2622. Font: Inter. Define once as CSS variables.
+What is not built yet. Remove each part once it is built.
 
 ## Behavior
-- Phone first; responsive by width.
 - Header: logo, "Cookbook", New, settings cog.
 - Search: title, ingredients, tags, notes; typo tolerant; keeps old results dimmed while loading. Filter state lives in the URL and survives back navigation.
 - Filters: phone = full panel behind "Filters (n)"; desktop = sidebar. A recipe must match every group in use. Category and cuisine: any selected value (a recipe has only one of each). Tags: all selected values. Total time: one choice (up to 30 min, 1 h, 4 h).
@@ -21,4 +17,4 @@ background #171412, surface #231f1c, border #453e37 (cards, dividers), input bor
 ## To confirm
 - Colors on a real phone.
 - Logo: closed book drawing, not finally approved.
-- Layout of maximum quantity and note in the editor on a phone: not in the mockups, show the owner in delivery 5.
+- Layout of maximum quantity and note in the editor on a phone: show the owner in delivery 5.
