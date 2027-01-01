@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env*
+!.env.example
+backups/
+*.dump
+.DS_Store
+.claude/settings.local.json
+
+# temporary handover notes, not part of the project
+handover/
