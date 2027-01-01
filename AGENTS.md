@@ -28,7 +28,7 @@ Read README.md and everything in docs/ before doing anything.
 - Phone first, responsive by screen width.
 - Accessible: keyboard, labels, contrast, large touch targets.
 - Loading, empty and error states are part of every delivery. No layout shift.
-- Small PRs, one per delivery, with a preview deployment from delivery 2 (when Vercel exists). The PR explains the delivery and follows .github/pull_request_template.md; GitHub issues are only for bugs and ideas. Always squash merge.
+- Small PRs, one per delivery, each with a preview deployment. The PR explains the delivery and follows .github/pull_request_template.md; GitHub issues are only for bugs and ideas. Always squash merge.
 
 ## Security (public repository)
 - No secrets, personal email, real recipes or database dumps in files in git. Seed data is made up. Commits use the owner's GitHub noreply address, set for this repository only; check `git config user.email` before committing.
