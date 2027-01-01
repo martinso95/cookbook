@@ -1,7 +1,7 @@
 # Plan
 
 ## Goal
-A private website for the owner's own recipes: add, view, edit, delete, search, browse, and follow them while cooking. Mostly used on a phone, sometimes desktop. US English, metric units. Must fit 100 to 1,000 recipes and still work after months without visits. Maybe more users later.
+A website for the owner's own recipes (only allowed people can sign in): add, view, edit, delete, search, browse, and follow them while cooking. Mostly used on a phone, sometimes desktop. US English, metric units. Must fit 100 to 1,000 recipes and still work after months without visits. Maybe more users later.
 The owner is a frontend-focused full-stack engineer (Next.js, React) who wants to learn and understand every part. Built from scratch, bit by bit.
 
 ## Stack
@@ -25,9 +25,9 @@ The owner is a frontend-focused full-stack engineer (Next.js, React) who wants t
 Vercel Hobby is non-commercial only. Neon Free: 1 GB database, 5 GB storage per project, 6 hours of restore history, 5 GB egress per month shared by database and photos. A custom domain is optional and paid. Default URL like cookbook-ms95.vercel.app (if free; only the URL has initials; repo is `cookbook`, app name "Cookbook").
 
 ## Deliveries
-Each: issue, branch, explanation, code, owner review, PR, CI, preview (from delivery 2), merge. Done only with loading, empty and error states.
+Each: explanation, branch, code, owner review, PR, CI, preview (from delivery 2), merge. Done only with loading, empty and error states.
 1. Project setup: Next.js, TypeScript, Tailwind, shadcn/ui, lint, tests, CI, design tokens, .env.example, how to run it in the README. No preview yet (needs Vercel). Done: runs locally, checks pass.
-2. Deployment on Vercel, with a preview per PR from here on. Done: empty page live.
+2. Deployment on Vercel, with a preview per PR from here on. iPhone home screen icon. Done: empty page live.
 3. Database: schema, migrations, predefined lists, backup script (see Technical rules), test photo upload to Neon storage. Done: owner can explain tables.
 4. Sign-in: allow list, rate limit, password reset script, settings page (email, change password, sign out). Owner registers right after deploy.
 5. Add and view a recipe: scaling, wake lock.

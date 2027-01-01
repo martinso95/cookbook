@@ -1,11 +1,24 @@
+# dependencies and build output
 node_modules/
 .next/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# test output
+test-results/
+playwright-report/
+
+# secrets and local settings
 .env*
 !.env.example
+.claude/settings.local.json
+
+# database backups
 backups/
 *.dump
+
 .DS_Store
-.claude/settings.local.json
 
 # temporary handover notes, not part of the project
 handover/

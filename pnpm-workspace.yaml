@@ -1,0 +1,6 @@
+# Save exact versions, so installs never change by surprise.
+saveExact: true
+
+# Install scripts run only for packages approved here.
+allowBuilds:
+  sharp: false

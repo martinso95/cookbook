@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* The app is always dark. The "dark" class on <html> turns on dark: styles. */
+@custom-variant dark (&:is(.dark *));
+
+/* All colors, defined once. The names are the ones shadcn/ui components use. */
+:root {
+  color-scheme: dark;
+
+  --background: #171412;
+  --foreground: #f5f1ea;
+  --card: #231f1c;
+  --card-foreground: #f5f1ea;
+  --popover: #231f1c;
+  --popover-foreground: #f5f1ea;
+
+  /* Main buttons, selected items and focus outlines. */
+  --primary: #f2b441;
+  --primary-foreground: #171412;
+
+  --secondary: #231f1c;
+  --secondary-foreground: #f5f1ea;
+
+  /* Skeletons and quiet surfaces. */
+  --muted: #2b2622;
+  --muted-foreground: #b8afa4;
+
+  /* Background of an item while hovering over it. */
+  --accent: #2b2622;
+  --accent-foreground: #f5f1ea;
+
+  --destructive: #f08a80;
+  --border: #453e37;
+  --input: #82776c;
+  --ring: #f2b441;
+  --image-placeholder: #3a3027;
+
+  --radius: 0.75rem;
+}
+
+/* Makes each variable available as a Tailwind class, such as bg-background. */
+@theme inline {
+  --font-sans: var(--font-inter);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-image-placeholder: var(--image-placeholder);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}
