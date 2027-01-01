@@ -5,7 +5,7 @@ Website for your own recipes. Next.js + TypeScript. Hobby project, built in smal
 Read README.md and everything in docs/ before doing anything.
 
 ## Hard rules
-1. NEVER commit, push, open a PR or merge until the owner says go. They review locally in VS Code first. A go covers that change only.
+1. NEVER commit, push, open a PR or merge until the owner says go. They review locally in VS Code first. A go covers that change only. They also review every PR on GitHub before it is merged; then they merge it or tell you to.
 2. Before building a slice, explain what you will build and why, then wait. The owner is here to learn and must be able to explain everything that gets merged.
 3. You may write all code and do setup, but keep the owner in the loop. Account sign-ups, consent screens and secrets are theirs to enter. Never ask them to paste a secret into chat.
 4. Research before deciding. Check official docs for current versions, limits and APIs. Do not rely on memory, assumptions, or the owner's suggestion alone: if they are wrong, say so with evidence. Label anything unverified.
@@ -28,7 +28,7 @@ Read README.md and everything in docs/ before doing anything.
 - Phone first, responsive by screen width.
 - Accessible: keyboard, labels, contrast, large touch targets.
 - Loading, empty and error states are part of every delivery. No layout shift.
-- Small PRs, one per delivery, with a preview deployment from delivery 2 (when Vercel exists). The PR explains the delivery; GitHub issues are only for bugs and ideas. Always squash merge.
+- Small PRs, one per delivery, with a preview deployment from delivery 2 (when Vercel exists). The PR explains the delivery and follows .github/pull_request_template.md; GitHub issues are only for bugs and ideas. Always squash merge.
 
 ## Security (public repository)
 - No secrets, personal email, real recipes or database dumps in files in git. Seed data is made up. Commits use the owner's GitHub noreply address, set for this repository only; check `git config user.email` before committing.
