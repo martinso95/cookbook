@@ -3,4 +3,5 @@ saveExact: true
 
 # Install scripts run only for packages approved here.
 allowBuilds:
+  esbuild: false
   sharp: false

@@ -13,7 +13,7 @@ Read README.md and everything in docs/ before doing anything.
 6. High code quality. No slop, no hacks, no hidden workarounds, no duplicate or fallback implementations. Raise any compromise with the owner, and explain it in the PR.
 7. Be honest about mistakes and uncertainty. Check the whole request before saying it is done.
 8. No credit card on any service. Free, long-term plans only.
-9. When a decision changes, update the docs in the same change. docs/ describes only what is not built yet: when something is built, remove it there. README.md stays short and describes what exists. Never write the same thing in two places.
+9. When a decision changes, update the docs in the same change. docs/ describes only what is not built yet: when something is built, remove it there. README.md describes what exists, so the owner can read it months later and understand the whole app: how the parts fit together, what each tool does and why it was chosen. Move such knowledge there when removing it from docs/. Keep it readable in about ten minutes; leave details to the code. Never write the same thing in two places.
 
 ## Code standards
 - Strict TypeScript; lint and format checked in CI.
